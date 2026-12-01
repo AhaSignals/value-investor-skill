@@ -2,6 +2,8 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
+[免安装体验微软反向 DCF，调整假设并查看敏感性](https://ahasignals.com/company-valuation/microsoft-msft-reverse-dcf-valuation/?utm_source=github&utm_medium=readme#experiment)
+
 ## 从一个股票名称，到可以检查的估值
 
 **免费的本地投研工作台：获取公开财报、检查现金创造能力、比较三种估值方法，保存哪些证据会改变你的判断。** 1 个 AI skill、8 个研究流程。研究台需要 Python 3.9+，不需要模型 API 或 pip 依赖。

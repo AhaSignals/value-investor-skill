@@ -2,6 +2,8 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
+[브라우저에서 Microsoft 역산 DCF 분석 체험하기](https://ahasignals.com/company-valuation/microsoft-msft-reverse-dcf-valuation/?utm_source=github&utm_medium=readme#experiment)
+
 ## v0.6 · Research desk
 
 무료 로컬 리서치 화면을 추가했습니다. `python3 scripts/investor.py desk`로 실행하고 Microsoft, Coca-Cola, Caterpillar의 실제 재무 자료를 확인하세요. 3가지 가치평가 모델, 민감도 분석과 연구 메모 저장을 제공합니다. 예시 가정은 검증된 적정가치나 투자 권고가 아닙니다. [Guide (English)](docs/research-desk.md). Python 3.9+.

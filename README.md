@@ -2,6 +2,8 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
+[Try the Microsoft reverse DCF in your browser](https://ahasignals.com/company-valuation/microsoft-msft-reverse-dcf-valuation/?utm_source=github&utm_medium=readme#experiment)
+
 ## From a stock name to a checkable valuation
 
 **A free local research desk: fetch public filings, inspect cash generation, test three valuation methods, and save what would change your mind.** One AI skill, eight research workflows. Python 3.9+, no model API or pip dependencies for the desk.

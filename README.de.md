@@ -2,6 +2,8 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
+[Reverse DCF am Beispiel Microsoft im Browser ausprobieren](https://ahasignals.com/company-valuation/microsoft-msft-reverse-dcf-valuation/?utm_source=github&utm_medium=readme#experiment)
+
 ## v0.6 · Research desk
 
 Neu: ein kostenloses lokales Research-Dashboard. Starten Sie `python3 scripts/investor.py desk` und prüfen Sie echte Finanzdaten von Microsoft, Coca-Cola und Caterpillar. Drei Bewertungsmethoden, Sensitivitätsanalyse und exportierbare Research-Notizen. Die Beispielannahmen sind keine bestätigten Unternehmenswerte oder Anlageempfehlungen. [Guide (English)](docs/research-desk.md). Python 3.9+.
