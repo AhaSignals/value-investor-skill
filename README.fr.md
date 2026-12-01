@@ -4,6 +4,8 @@
 
 [Tester le DCF inversé de Microsoft dans le navigateur](https://ahasignals.com/company-valuation/microsoft-msft-reverse-dcf-valuation/?utm_source=github&utm_medium=readme#experiment)
 
+[Quelle rentabilité des capitaux propres le cours de JPM suppose-t-il ?](https://ahasignals.com/company-valuation/jpmorgan-jpm-bank-stock-valuation/?utm_source=github&utm_medium=readme#experiment) · [Quelle croissance de l’AFFO par action le cours de Realty Income implique-t-il ?](https://ahasignals.com/company-valuation/realty-income-o-reit-valuation/?utm_source=github&utm_medium=readme#experiment)
+
 ## v0.6 · Research desk
 
 Nouveau : un tableau de recherche local gratuit. Lancez `python3 scripts/investor.py desk` pour examiner les données financières réelles de Microsoft, Coca-Cola et Caterpillar. Trois méthodes de valorisation, analyse de sensibilité et notes exportables. Les hypothèses illustratives ne constituent ni une juste valeur vérifiée ni un conseil en investissement. [Guide (English)](docs/research-desk.md). Python 3.9+.

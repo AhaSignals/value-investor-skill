@@ -4,6 +4,8 @@
 
 [ブラウザーで Microsoft の逆 DCF 分析を試す](https://ahasignals.com/company-valuation/microsoft-msft-reverse-dcf-valuation/?utm_source=github&utm_medium=readme#experiment)
 
+[JPMの株価が織り込む自己資本利益率は？](https://ahasignals.com/company-valuation/jpmorgan-jpm-bank-stock-valuation/?utm_source=github&utm_medium=readme#experiment) · [Realty Incomeの1株当たりAFFOに必要な成長率は？](https://ahasignals.com/company-valuation/realty-income-o-reit-valuation/?utm_source=github&utm_medium=readme#experiment)
+
 ## v0.6 · Research desk
 
 無料のローカル研究画面を追加しました。`python3 scripts/investor.py desk` で起動し、Microsoft・Coca-Cola・Caterpillar の実際の財務データを確認できます。3 種類の評価モデル、感応度分析、研究メモの保存に対応。評価の前提は例示であり、投資判断や適正価格の保証ではありません。 [Guide (English)](docs/research-desk.md). Python 3.9+.

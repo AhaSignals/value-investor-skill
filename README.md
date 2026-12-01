@@ -4,6 +4,8 @@
 
 [Try the Microsoft reverse DCF in your browser](https://ahasignals.com/company-valuation/microsoft-msft-reverse-dcf-valuation/?utm_source=github&utm_medium=readme#experiment)
 
+[What return on equity does JPM’s share price imply?](https://ahasignals.com/company-valuation/jpmorgan-jpm-bank-stock-valuation/?utm_source=github&utm_medium=readme#experiment) · [How fast must Realty Income’s AFFO per share grow?](https://ahasignals.com/company-valuation/realty-income-o-reit-valuation/?utm_source=github&utm_medium=readme#experiment)
+
 ## From a stock name to a checkable valuation
 
 **A free local research desk: fetch public filings, inspect cash generation, test three valuation methods, and save what would change your mind.** One AI skill, eight research workflows. Python 3.9+, no model API or pip dependencies for the desk.
