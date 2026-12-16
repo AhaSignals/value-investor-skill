@@ -2,6 +2,8 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
+[从 Awesome Claude Skills 来的？体验示例或下载 ZIP](https://ahasignals.com/value-investor-skill/?utm_source=awesome-claude-skills&utm_medium=readme&utm_campaign=value_investor)
+
 [免安装体验微软反向 DCF，调整假设并查看敏感性](https://ahasignals.com/company-valuation/microsoft-msft-reverse-dcf-valuation/?utm_source=github&utm_medium=readme#experiment)
 
 [摩根大通的股价隐含多高的净资产收益率？](https://ahasignals.com/company-valuation/jpmorgan-jpm-bank-stock-valuation/?utm_source=github&utm_medium=readme#experiment) · [Realty Income 的每股调整后运营资金需要增长多快？](https://ahasignals.com/company-valuation/realty-income-o-reit-valuation/?utm_source=github&utm_medium=readme#experiment)

@@ -2,6 +2,8 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
+[Found us on Awesome Claude Skills? Try the demo or download the ZIP](https://ahasignals.com/value-investor-skill/?utm_source=awesome-claude-skills&utm_medium=readme&utm_campaign=value_investor)
+
 [Try the Microsoft reverse DCF in your browser](https://ahasignals.com/company-valuation/microsoft-msft-reverse-dcf-valuation/?utm_source=github&utm_medium=readme#experiment)
 
 [What return on equity does JPM’s share price imply?](https://ahasignals.com/company-valuation/jpmorgan-jpm-bank-stock-valuation/?utm_source=github&utm_medium=readme#experiment) · [How fast must Realty Income’s AFFO per share grow?](https://ahasignals.com/company-valuation/realty-income-o-reit-valuation/?utm_source=github&utm_medium=readme#experiment)
